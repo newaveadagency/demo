@@ -1,3 +1,41 @@
+/* Safari popravak: element pomaknut ispod ruba roditelja s overflow:hidden Safari nikad ne javlja kao vidljiv, pa takav element promatramo preko roditelja */
+(function () {
+  var IO = window.IntersectionObserver;
+  if (!IO || IO.__clipFix) return;
+  function clipped(el) {
+    var p = el.parentElement; if (!p) return null;
+    if (!/hidden|clip/.test(getComputedStyle(p).overflow + getComputedStyle(p).overflowY)) return null;
+    var r = el.getBoundingClientRect(), q = p.getBoundingClientRect();
+    return (r.top >= q.bottom - 1 || r.bottom <= q.top + 1 || r.left >= q.right - 1 || r.right <= q.left + 1) ? p : null;
+  }
+  function Fixed(cb, opt) {
+    var map = new Map(), self = this;
+    var io = new IO(function (es) {
+      var out = [];
+      es.forEach(function (e) {
+        var kids = map.get(e.target);
+        if (!kids) { out.push(e); return; }
+        kids.slice().forEach(function (k) { out.push({ target: k, isIntersecting: e.isIntersecting, intersectionRatio: e.intersectionRatio, boundingClientRect: k.getBoundingClientRect(), intersectionRect: e.intersectionRect, rootBounds: e.rootBounds, time: e.time }); });
+      });
+      if (out.length) cb(out, self);
+    }, opt);
+    this.observe = function (el) {
+      var p = clipped(el);
+      if (!p) return io.observe(el);
+      if (!map.has(p)) { map.set(p, []); io.observe(p); }
+      if (map.get(p).indexOf(el) < 0) map.get(p).push(el);
+    };
+    this.unobserve = function (el) {
+      var hit = false;
+      map.forEach(function (kids, p) { var i = kids.indexOf(el); if (i > -1) { hit = true; kids.splice(i, 1); if (!kids.length) { map.delete(p); io.unobserve(p); } } });
+      if (!hit) io.unobserve(el);
+    };
+    this.disconnect = function () { map.clear(); io.disconnect(); };
+    this.takeRecords = function () { return []; };
+  }
+  Fixed.__clipFix = true;
+  window.IntersectionObserver = Fixed;
+})();
 /* Pizzeria Sebastian – skripta stranice (demo) */
 (function () {
   "use strict";
@@ -59,6 +97,8 @@
       });
     }, { rootMargin: "0px 0px -8% 0px" });
     targets.forEach(function (el) { io.observe(el); });
+    /* naslov u heroju odmah, neovisno o IntersectionObserveru */
+    setTimeout(function () { $$("h1 [data-anim]").forEach(function (el) { el.classList.add("in"); io.unobserve(el); }); }, 150);
     var co = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { count(e.target); co.unobserve(e.target); } });
     }, { threshold: 0.6 });
