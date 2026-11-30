@@ -83,11 +83,15 @@
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (!e.isIntersecting) return;
-        e.target.classList.add("in");
+        (e.target._anim || [e.target]).forEach(function (t) { t.classList.add("in"); });
         io.unobserve(e.target);
       });
     }, { rootMargin: "0px 0px -8% 0px" });
-    targets.forEach(function (el) { io.observe(el); });
+    /* "rise" je ispod ruba roditelja s overflow:hidden; Safari ga tada ne vidi, pa promatramo roditelja */
+    targets.forEach(function (el) {
+      var o = el.dataset.anim === "rise" && el.parentElement ? el.parentElement : el;
+      (o._anim = o._anim || []).push(el); io.observe(o);
+    });
     var co = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { count(e.target); co.unobserve(e.target); } });
     }, { threshold: 0.6 });
