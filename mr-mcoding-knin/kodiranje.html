@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Kodiranje, CarPlay i navigacija 2026 – Mr.Mcoding Knin</title>
+<meta name="description" content="Kodiranje vozila u Kninu: CarPlay i Android Auto, karte 2026 s radarima, needle sweep, ambijentalno svjetlo, adaptacije i kalibracije modula.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='23' fill='%230b0b0d' stroke='%23e3141d' stroke-width='2'/%3E%3Ccircle cx='24' cy='24' r='12.5' fill='none' stroke='%23c9ccd2' stroke-width='4.6' stroke-dasharray='3.3 3.25'/%3E%3Cpath d='M6.5 31.5c5-6.6 11.4-9.6 19-9.8 6.4-.2 11.6 2.2 16 6.6' fill='none' stroke='%23e3141d' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/barlow-condensed-800i-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Dekarbonizacija – Mr.Mcoding Knin"><meta property="og:locale" content="hr_HR">
+<meta property="og:title" content="Kodiranje, CarPlay i navigacija 2026 – Mr.Mcoding Knin"><meta property="og:description" content="Kodiranje vozila u Kninu: CarPlay i Android Auto, karte 2026 s radarima, needle sweep, ambijentalno svjetlo, adaptacije i kalibracije modula."><meta property="og:image" content="img/audi-kodiranje-laptop.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRepair", "name": "Dekarbonizacija – Mr.Mcoding Knin", "description": "Dekarbonizacija motora, čišćenje DPF-a i EGR-a, dijagnostika i kodiranje vozila u Kninu.", "telephone": "+385955177865", "email": "dekarbonizacija_knin@yahoo.com", "image": "img/audi-a6-dekarbonizacija.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Matijaševa ul. 4", "postalCode": "22300", "addressLocality": "Knin", "addressCountry": "HR"}, "geo": {"@type": "GeoCoordinates", "latitude": 44.0455603, "longitude": 16.198939}, "hasMap": "https://www.google.com/maps?cid=1974684233209630230", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "21:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "14", "bestRating": "5"}, "sameAs": ["https://www.facebook.com/p/Dekarbonizacija-MrMcoding-61572280868740/", "https://www.instagram.com/dekarbonizacija_mr.mcoding/", "https://www.tiktok.com/@dekarbonizacija_knin"], "areaServed": "Knin"}</script>
+</head>
+<body>
+<a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.2 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></symbol>
+</svg><header class="nav" data-cms-shared="zaglavlje"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Dekarbonizacija Mr.Mcoding – naslovnica"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#0b0b0d" stroke="#e3141d" stroke-width="1.6"/><g class="gear"><circle cx="24" cy="24" r="12.5" fill="none" stroke="#c9ccd2" stroke-width="4.6" stroke-dasharray="3.3 3.25"/><circle cx="24" cy="24" r="9" fill="none" stroke="#c9ccd2" stroke-width="2.4"/><circle cx="24" cy="24" r="3" fill="#c9ccd2"/></g><path d="M6.5 31.5c5-6.6 11.4-9.6 19-9.8 6.4-.2 11.6 2.2 16 6.6" fill="none" stroke="#e3141d" stroke-width="2.6" stroke-linecap="round"/></svg><span><b>Mr.<i>Mc</i>oding</b><small>Dekarbonizacija · Knin</small></span></a>
+  <ul class="menu" id="izbornik"><li><a href="index.html">Naslovnica</a></li><li><a href="index.html#usluge">Usluge</a></li><li><a href="kodiranje.html" class="on">Kodiranje</a></li><li><a href="index.html#radovi">Radovi</a></li><li><a href="index.html#recenzije">Recenzije</a></li><li><a href="index.html#kontakt">Kontakt</a></li></ul>
+  <div class="cta">
+    <a class="tel" href="tel:+385955177865" aria-label="Nazovite 095 517 7865"><svg class="i" aria-hidden="true"><use href="#phone"/></svg><span>095 517 7865</span></a>
+    <a class="btn" href="index.html#kontakt">Rezerviraj termin</a>
+    <button class="burger" aria-label="Izbornik" aria-controls="izbornik" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h11M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<main id="sadrzaj">
+<section class="phero">
+  <div class="wrap">
+    <div>
+      <span class="kick" data-anim>Kodiranje · Dijagnostika · CarPlay</span>
+      <h1 data-anim data-d="1">Auto može <em>više</em> nego što pokazuje.</h1>
+      <p class="lead" data-anim data-d="2">Mnoge funkcije već postoje u vašem vozilu, samo nisu uključene. Kodiranjem ih aktiviramo: od CarPlaya i karata za 2026. s radarima do needle sweepa i ambijentalnog svjetla u 30+ boja.</p>
+      <div class="acts" data-anim data-d="3"><a class="btn" href="#upit">Pitaj za svoj auto <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a><a class="btn btn-line" href="tel:+385955177865"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>095 517 7865</a></div>
+    </div>
+    <div class="shot" data-anim data-d="2"><img src="img/audi-kodiranje-laptop.jpg" alt="Prijenosno računalo s logotipom Mr.Mcoding spojeno na Audi" width="720" height="1280" fetchpriority="high" data-parallax="0.04"></div>
+  </div>
+</section>
+<div class="mq" aria-label="Usluge"><div class="track"><span>Dekarbonizacija motora</span><span>DPF čišćenje</span><span>EGR čišćenje</span><span>HHO čišćenje</span><span>Dijagnostika</span><span>Kodiranje</span><span>CarPlay · Android Auto</span><span>Navigacija 2026 s radarima</span><span>Needle sweep</span><span>Čisti motor, štedi gorivo</span><span aria-hidden="true" style="display:contents"><span>Dekarbonizacija motora</span><span>DPF čišćenje</span><span>EGR čišćenje</span><span>HHO čišćenje</span><span>Dijagnostika</span><span>Kodiranje</span><span>CarPlay · Android Auto</span><span>Navigacija 2026 s radarima</span><span>Needle sweep</span><span>Čisti motor, štedi gorivo</span></span></div></div>
+
+<section class="sec light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kick" data-anim>Što aktiviramo</span><h2 data-anim data-d="1">Dvanaest razloga <em>za kodiranje.</em></h2></div>
+      <p class="lead" data-anim data-d="2">Što se može uključiti ovisi o marki, modelu i opremi. Javite se s podacima o vozilu pa vam kažemo što je moguće.</p>
+    </div>
+    <div class="feat">
+      <div class="f" data-anim data-d="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v10H3zM7 21h10M12 17v4"/></svg><h3>Navigacija 2026</h3><p>Ažuriranje karata za 2026. s radarima.</p></div>
+      <div class="f" data-anim data-d="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v12H5zM9 20h6M12 8v4M10 10h4"/></svg><h3>CarPlay · Android Auto</h3><p>Aktivacija Apple CarPlaya i Android Autoa, moguće i na daljinu.</p></div>
+      <div class="f" data-anim data-d="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 0 1 16 0M12 15l4-5"/></svg><h3>Needle sweep</h3><p>Kazaljke na ploči naprave puni krug pri paljenju.</p></div>
+      <div class="f" data-anim data-d="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v11H3zM7 20h10M7 9h4M7 12h7"/></svg><h3>Virtualna tabla</h3><p>Promjena izgleda ploče: Audi S/RS, VW R, BMW M Performance, Alpina.</p></div>
+      <div class="f" data-anim data-d="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><h3>Navigacija na ploči</h3><p>Prikaz navigacije na instrument ploči uz Android Auto.</p></div>
+      <div class="f" data-anim data-d="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg><h3>Start/Stop</h3><p>Start/Stop se više ne mora gasiti ručno pri svakom paljenju.</p></div>
+      <div class="f" data-anim data-d="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 14l3-6h8l3 6M6 18h12M8 14h8"/></svg><h3>Retrovizori unatrag</h3><p>Automatsko spuštanje retrovizora pri vožnji unatrag.</p></div>
+      <div class="f" data-anim data-d="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h6M15 12h6M9 9h6v6H9z"/></svg><h3>Dnevna svjetla</h3><p>Aktivacija DRL svjetala i stop svjetala kao dnevnih.</p></div>
+      <div class="f" data-anim data-d="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 0 16M12 8v4l3 2"/></svg><h3>Maglenke u zavojima</h3><p>Maglenke se pale kao pomoć pri skretanju.</p></div>
+      <div class="f" data-anim data-d="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16c3-6 13-6 16 0M8 12l-2-3M16 12l2-3M12 10V6"/></svg><h3>Ambijentalno svjetlo</h3><p>Dodavanje više od 30 boja ambijentalnog osvjetljenja.</p></div>
+      <div class="f" data-anim data-d="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4-4v8zM19 12l-4-4v8z"/></svg><h3>American style</h3><p>Stalno upaljeni žmigavci kao pozicijska svjetla.</p></div>
+      <div class="f" data-anim data-d="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h5"/></svg><h3>Moduli i greške</h3><p>Resetiranje, adaptacija i kalibracija modula, brisanje grešaka.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec steel">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="kick" data-anim>Pogledajte</span><h2 data-anim data-d="1">Tri sitnice <em>koje se vide.</em></h2></div></div>
+    <div class="demo">
+      <div class="dm" data-demo data-anim><div class="stage"><svg viewBox="0 0 200 175" role="img" aria-label="RPM × 1000"><path d="M30.7 140A80 80 0 1 1 169.3 140" fill="none" stroke="#2a2b31" stroke-width="6"/><path d="M178.8 86.1A80 80 0 0 1 169.3 140" fill="none" stroke="#e3141d" stroke-width="6"/><g stroke="#c9ccd2" stroke-width="2.4" stroke-linecap="round"><line x1="30.7" y1="140.0" x2="41.1" y2="134.0"/><line x1="20.4" y1="108.4" x2="27.4" y2="107.6"/><line x1="23.9" y1="75.3" x2="35.3" y2="79.0"/><line x1="40.5" y1="46.5" x2="45.8" y2="51.2"/><line x1="67.5" y1="26.9" x2="72.3" y2="37.9"/><line x1="100.0" y1="20.0" x2="100.0" y2="27.0"/><line x1="132.5" y1="26.9" x2="127.7" y2="37.9"/><line x1="159.5" y1="46.5" x2="154.2" y2="51.2"/><line x1="176.1" y1="75.3" x2="164.7" y2="79.0"/><line x1="179.6" y1="108.4" x2="172.6" y2="107.6"/><line x1="169.3" y1="140.0" x2="158.9" y2="134.0"/></g><text x="100" y="128" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-style="italic" font-size="34" fill="#fff">RPM</text><text x="100" y="150" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="12" letter-spacing="3" fill="#a3a5ad">× 1000</text><g class="needle"><path d="M97.5 100 100 30 102.5 100z" fill="#e3141d"/></g><circle cx="100" cy="100" r="9" fill="#0b0b0d" stroke="#c9ccd2" stroke-width="2.5"/></svg></div><h3>Needle sweep</h3><p>Pri paljenju kazaljke odu do kraja skale i vrate se.</p></div>
+      <div class="dm" data-demo data-anim data-d="1"><div class="stage"><div class="amb" aria-hidden="true"></div></div><h3>Ambijent 30+ boja</h3><p>Ambijentalno osvjetljenje u više od 30 boja.</p></div>
+      <div class="dm" data-demo data-anim data-d="2"><div class="stage"><div class="blink" aria-hidden="true"><span class="on"></span><span></span></div></div><h3>American style</h3><p>Žmigavci svijetle stalno, a trepću samo kad skrećete.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap split">
+    <div class="pic" data-anim="clip"><img src="img/dijagnostika-tablet.jpg" alt="Dijagnostički tablet u Škodi tijekom aktivacije" width="960" height="1280" loading="lazy"></div>
+    <div>
+      <span class="kick" data-anim>Online</span>
+      <h2 data-anim data-d="1" style="font-size:clamp(40px,5vw,68px);margin-top:16px">Neke aktivacije <em>i na daljinu.</em></h2>
+      <p class="lead" data-anim data-d="2" style="margin-top:18px">CarPlay, Android Auto, Smart Link i ažuriranje navigacije mogu se napraviti i online. Ne morate ni dolaziti u Knin – vodimo vas korak po korak.</p>
+      <ul data-anim data-d="3"><li>Pošaljite marku, model i godište vozila</li><li>Dogovorimo postupak i cijenu</li><li>Aktivaciju radimo zajedno, online</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec steel">
+  <div class="wrap">
+    <div class="cards3">
+      <figure data-anim="clip"><img src="img/audi-dijagnostika-laptop.jpg" alt="Laptop s dijagnostikom na suvozačevom sjedalu Audija" width="720" height="1280" loading="lazy"><figcaption>Dijagnostika</figcaption></figure>
+      <figure data-anim="clip" data-d="1"><img src="img/vw-instrument-ploca.jpg" alt="Upaljena instrument ploča Volkswagena nakon kodiranja" width="960" height="1280" loading="lazy"><figcaption>VW ploča</figcaption></figure>
+      <figure data-anim="clip" data-d="2"><img src="img/kodiranje-motorni-prostor.jpg" alt="Laptop na otvorenom motornom prostoru tijekom kodiranja" width="720" height="1280" loading="lazy"><figcaption>Kodiranje</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="upit">
+  <div class="wrap contact">
+    <div class="info">
+      <div data-anim><span class="kick">Upit</span><h2 style="font-size:clamp(42px,6vw,80px);margin-top:16px">Što želite <em>uključiti?</em></h2></div>
+      <p class="lead" data-anim data-d="1">Napišite marku, model, godište i što želite aktivirati. Javit ćemo vam je li moguće.</p>
+      <div data-anim data-d="1"><span class="status" data-open>Radno vrijeme</span></div>
+      <a class="row" href="tel:+385955177865" data-anim data-d="2"><span class="ic"><svg class="i" aria-hidden="true"><use href="#phone"/></svg></span><span><small>Telefon</small><b>095 517 7865</b></span></a>
+      <a class="row" href="mailto:dekarbonizacija_knin@yahoo.com" data-anim data-d="2"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span><span><small>E-pošta</small><b>dekarbonizacija_knin@yahoo.com</b></span></a>
+    </div>
+    <form class="form lead-form" data-mail="dekarbonizacija_knin@yahoo.com" data-anim data-d="1">
+      <h3>Rezervirajte <em>termin</em></h3>
+      <p>Upišite vozilo i što vas muči. Obrazac otvara pripremljenu poruku u vašem programu za e-poštu – samo kliknite Pošalji.</p>
+      <div class="fg">
+        <div><label for="k-ime">Ime</label><input id="k-ime" name="ime" autocomplete="name" required></div>
+        <div><label for="k-tel">Telefon</label><input id="k-tel" name="tel" type="tel" autocomplete="tel" required></div>
+        <div><label for="k-voz">Vozilo</label><input id="k-voz" name="vozilo" placeholder="npr. Audi A6 2.0 TDI, 2014."></div>
+        <div><label for="k-usl">Usluga</label><select id="k-usl" name="usluga"><option>Kodiranje i aktivacije</option><option>Dekarbonizacija motora</option><option>Čišćenje DPF-a</option><option>Čišćenje EGR-a</option><option>Dijagnostika</option><option>Navigacija 2026 s radarima</option><option>Nešto drugo</option></select></div>
+        <div class="full"><label for="k-dan">Željeni dan</label><input id="k-dan" name="dan" placeholder="npr. subota prijepodne"></div>
+        <div class="full"><label for="k-por">Poruka</label><textarea id="k-por" name="poruka" placeholder="Lampica na ploči, greška, gubitak snage, dim…"></textarea></div>
+      </div>
+      <button class="btn" type="submit">Pošalji upit <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <p class="ok" role="status">Otvara se e-pošta s pripremljenom porukom. Ako se ništa ne dogodi, nazovite 095 517 7865.</p>
+      <p class="note">Brže je telefonom: <a class="ul" href="tel:+385955177865">095 517 7865</a></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot" data-cms-shared="podnožje"><div class="wrap">
+  <div>
+    <a class="logo" href="index.html" aria-label="Dekarbonizacija Mr.Mcoding – naslovnica"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#0b0b0d" stroke="#e3141d" stroke-width="1.6"/><g class="gear"><circle cx="24" cy="24" r="12.5" fill="none" stroke="#c9ccd2" stroke-width="4.6" stroke-dasharray="3.3 3.25"/><circle cx="24" cy="24" r="9" fill="none" stroke="#c9ccd2" stroke-width="2.4"/><circle cx="24" cy="24" r="3" fill="#c9ccd2"/></g><path d="M6.5 31.5c5-6.6 11.4-9.6 19-9.8 6.4-.2 11.6 2.2 16 6.6" fill="none" stroke="#e3141d" stroke-width="2.6" stroke-linecap="round"/></svg><span><b>Mr.<i>Mc</i>oding</b><small>Dekarbonizacija · Knin</small></span></a>
+    <p style="margin-top:16px;max-width:38ch">Dekarbonizacija motora, čišćenje DPF-a i EGR-a, dijagnostika i kodiranje vozila u Kninu.</p>
+  </div>
+  <div><h4>Kontakt</h4><ul>
+    <li><a href="tel:+385955177865">095 517 7865</a></li>
+    <li><a href="mailto:dekarbonizacija_knin@yahoo.com">dekarbonizacija_knin@yahoo.com</a></li>
+    <li><a href="https://www.google.com/maps?cid=1974684233209630230" target="_blank" rel="noopener">Matijaševa ul. 4, 22300 Knin</a></li>
+    <li>Pon–sub 08–21 · ned zatvoreno</li>
+  </ul></div>
+  <div><h4>Pratite nas</h4><ul>
+    <li><a href="https://www.facebook.com/p/Dekarbonizacija-MrMcoding-61572280868740/" target="_blank" rel="noopener">Facebook</a></li>
+    <li><a href="https://www.instagram.com/dekarbonizacija_mr.mcoding/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.tiktok.com/@dekarbonizacija_knin" target="_blank" rel="noopener">TikTok</a></li>
+    <li><a href="kodiranje.html">Kodiranje i aktivacije</a></li>
+  </ul></div>
+  <div class="fine"><span>© Dekarbonizacija – Mr.Mcoding, Knin</span><span>Prijedlog web stranice – nije službena stranica tvrtke</span></div>
+</div></footer>
+<nav class="mbar" data-cms-shared="mobilni gumbi" aria-label="Brzi kontakt">
+  <a href="tel:+385955177865"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Nazovi</a>
+  <a href="mailto:dekarbonizacija_knin@yahoo.com"><svg class="i" aria-hidden="true"><use href="#mail"/></svg>E-mail</a>
+  <a href="https://www.google.com/maps?cid=1974684233209630230" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Karta</a>
+</nav>
+<script src="app.js" defer></script>
+</body>
+</html>
